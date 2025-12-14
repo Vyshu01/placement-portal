@@ -134,12 +134,6 @@ ii> git clone https://github.com/atinder11/Placement-Portal
 
 
 
-### Team Member
 
-- [Atinder Kumar](https://github.com/atinder11)
-
-- [Suyash Rawat](https://github.com/SuyashRawat)
-
-- [Jatin Tagore](https://github.com/jazz1706)
 
 
